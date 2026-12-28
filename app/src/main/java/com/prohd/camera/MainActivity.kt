@@ -118,7 +118,7 @@ class MainActivity : AppCompatActivity() {
             setPadding(18, 28, 18, 12)
             setBackgroundColor(0x99000000.toInt())
         }
-        val title = label("كاميرا Pro HD", 21, Color.WHITE)
+        val title = label("كاميرا Pro HD", 21f, Color.WHITE)
         title.gravity = Gravity.CENTER
         top.addView(title)
         status = label("الوضع التلقائي • جارٍ تهيئة الكاميرا", 13, 0xFFE5A93B.toInt())
