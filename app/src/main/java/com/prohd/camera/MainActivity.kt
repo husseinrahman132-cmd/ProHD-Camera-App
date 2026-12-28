@@ -121,7 +121,8 @@ class MainActivity : AppCompatActivity() {
         val title = label("كاميرا Pro HD", 21f, Color.WHITE)
         title.gravity = Gravity.CENTER
         top.addView(title)
-        status = label("الوضع التلقائي • جارٍ تهيئة الكاميرا", 13, 0xFFE5A93B.toInt())
+  ة
+status = label("الوضع التلقائي • جارٍ تهيئة الكاميرا", 13f, 0xFFE5A93B.toInt()) 0xFFE5A93 0xFFE5A93B.toInt())
         status.gravity = Gravity.CENTER
         top.addView(status)
         root.addView(top, FrameLayout.LayoutParams(-1, -2, Gravity.TOP))
